@@ -1,3 +1,5 @@
+### Hi there 👋
+
 - 🔭 Currently working on systems tooling and CLI applications in Rust
 - 🌱 Deepening my understanding of async runtimes, allocators, and unsafe Rust
 - ⚡ Interested in operating systems, networking, and developer tooling
